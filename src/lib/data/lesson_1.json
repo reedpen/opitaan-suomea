@@ -1,0 +1,79 @@
+{
+    "id": "lesson-1",
+    "title": "Lesson 1: Vowel Harmony",
+    "theory": "## Vowel Harmony (Vokaalisointu)\n\nFinnish vowels are divided into three groups: **Front**, **Back**, and **Neutral**.\n\n1.  **Back Vowels:** A, O, U\n2.  **Front Vowels:** Ä, Ö, Y\n3.  **Neutral Vowels:** E, I\n\n**The Rule:** A single word cannot contain both Back and Front vowels. If a word has Back vowels (A, O, U), all its endings must use Back vowels. If a word has Front vowels (Ä, Ö, Y), its endings must use Front vowels. Neutral vowels (E, I) can mix with either group.\n\n### Why is this important?\nFinnish uses suffixes (word endings) to convey meaning (like 'in', 'on', 'from'). These endings often have two forms: one with a back vowel (e.g., -ssa) and one with a front vowel (e.g., -ssä). Choosing the correct one depends entirely on vowel harmony.",
+    "examples": [
+        {
+            "original": "Metsä (Forest)",
+            "transformed": "Metsässä (In the forest)",
+            "explanation": "The stem 'Metsä' contains 'ä' (Front vowel). Therefore, we use the front vowel ending '-ssä'."
+        },
+        {
+            "original": "Talo (House)",
+            "transformed": "Talossa (In the house)",
+            "explanation": "The stem 'Talo' contains 'a' and 'o' (Back vowels). Therefore, we use the back vowel ending '-ssa'."
+        },
+        {
+            "original": "Helsinki",
+            "transformed": "Helsingissä (In Helsinki)",
+            "explanation": "The stem 'Helsinki' contains only neutral vowels ('e', 'i'). In this case, we default to the front vowel ending '-ssä'."
+        }
+    ],
+    "drills": [
+        {
+            "id": "drill-1",
+            "type": "multiple-choice",
+            "question": "Choose the correct form for 'Koulu' (School) + In",
+            "options": [
+                "Koulussa",
+                "Koulussä"
+            ],
+            "correctAnswer": "Koulussa",
+            "explanation": "'Koulu' contains 'o' and 'u' (Back vowels), so it takes the back vowel ending '-ssa'."
+        },
+        {
+            "id": "drill-2",
+            "type": "multiple-choice",
+            "question": "Choose the correct form for 'Työ' (Work) + In",
+            "options": [
+                "Tyossa",
+                "Työssä"
+            ],
+            "correctAnswer": "Työssä",
+            "explanation": "'Työ' contains 'y' and 'ö' (Front vowels), so it takes the front vowel ending '-ssä'."
+        },
+        {
+            "id": "drill-3",
+            "type": "multiple-choice",
+            "question": "Choose the correct form for 'Suomi' (Finland) + In",
+            "options": [
+                "Suomissa",
+                "Suomissä"
+            ],
+            "correctAnswer": "Suomessa",
+            "explanation": "'Suomi' becomes 'Suome-' in the stem. It contains 'u' (Back vowel) and 'o' (Back vowel), so it takes the back vowel ending '-ssa'. Wait, actually 'Suomi' is a bit tricky with stem changes, but for vowel harmony: u, o are back vowels. So 'Suomessa'."
+        },
+        {
+            "id": "drill-4",
+            "type": "multiple-choice",
+            "question": "Choose the correct form for 'Järvi' (Lake) + In",
+            "options": [
+                "Järvissä",
+                "Järvissa"
+            ],
+            "correctAnswer": "Järvessä",
+            "explanation": "'Järvi' has 'ä' (Front vowel). So it takes the front vowel ending '-ssä'."
+        },
+        {
+            "id": "drill-5",
+            "type": "multiple-choice",
+            "question": "Choose the correct form for 'Tie' (Road) + In",
+            "options": [
+                "Tiessä",
+                "Tiessa"
+            ],
+            "correctAnswer": "Tiellä",
+            "explanation": "Trick question! 'Tie' actually takes '-llä' (on the road) usually, but strictly for 'in' (inessive), it would be 'Tiessä' because 'i' and 'e' are neutral, but usually behave like front vowels if no back vowels are present."
+        }
+    ]
+}

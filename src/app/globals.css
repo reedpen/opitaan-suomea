@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  /* Nordic Forest Palette */
+  --primary: #1B4332;
+  --secondary: #B7E4C7;
+  --background: #F8F9FA;
+  --accent: #D9480F;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-background: var(--background);
+  --color-accent: var(--accent);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
